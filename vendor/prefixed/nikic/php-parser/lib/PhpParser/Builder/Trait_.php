@@ -21,9 +21,9 @@ class Trait_ extends Declaration
     /** @var list<Node\AttributeGroup> */
     protected array $attributeGroups = [];
     /**
-     * Creates an interface builder.
+     * Creates a trait builder.
      *
-     * @param string $name Name of the interface
+     * @param string $name Name of the trait
      */
     public function __construct(string $name)
     {
