@@ -64,6 +64,7 @@ use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\NullableTypeN
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\ObjectShapeItemNode;
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\ObjectShapeNode;
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\OffsetAccessTypeNode;
+use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\TemplateDeclarationTypeNode;
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\ThisTypeNode;
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\TypeNode;
 use Matomo\Dependencies\ApiReference\PHPStan\PhpDocParser\Ast\Type\UnionTypeNode;
@@ -379,6 +380,9 @@ final class Printer
         }
         if ($node instanceof IdentifierTypeNode) {
             return $node->name;
+        }
+        if ($node instanceof TemplateDeclarationTypeNode) {
+            return $node->name . ' of ' . $this->printType($node->bound);
         }
         if ($node instanceof NameNode) {
             return $node->toCodeString();

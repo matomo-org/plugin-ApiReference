@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitab604bd8011495e296af844323ebf36b
+class ComposerStaticInite419c594676c5cac5e728b5753506340
 {
     public static $files = array (
         '66cfd3a7190309803b5cc0fea03a4cdc' => __DIR__ . '/../..' . '/symfony/deprecation-contracts/function.php',
@@ -257,12 +257,14 @@ class ComposerStaticInitab604bd8011495e296af844323ebf36b
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\ObjectShapeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/ObjectShapeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\OffsetAccessTypeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/OffsetAccessTypeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\RelativeNameNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/RelativeNameNode.php',
+        'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\TemplateDeclarationTypeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/TemplateDeclarationTypeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\ThisTypeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/ThisTypeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\TypeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/TypeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Ast\\Type\\UnionTypeNode' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Ast/Type/UnionTypeNode.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Lexer\\Lexer' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Lexer/Lexer.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\ParserConfig' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/ParserConfig.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Parser\\ConstExprParser' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Parser/ConstExprParser.php',
+        'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Parser\\IntegerLiteralNormalizer' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Parser/IntegerLiteralNormalizer.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Parser\\ParserException' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Parser/ParserException.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Parser\\PhpDocParser' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Parser/PhpDocParser.php',
         'Matomo\\Dependencies\\ApiReference\\PHPStan\\PhpDocParser\\Parser\\StringUnescaper' => __DIR__ . '/../..' . '/phpstan/phpdoc-parser/src/Parser/StringUnescaper.php',
@@ -733,7 +735,7 @@ class ComposerStaticInitab604bd8011495e296af844323ebf36b
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->classMap = ComposerStaticInitab604bd8011495e296af844323ebf36b::$classMap;
+            $loader->classMap = ComposerStaticInite419c594676c5cac5e728b5753506340::$classMap;
 
         }, null, ClassLoader::class);
     }
