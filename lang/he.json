@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "אימות משתמש"
+        "LookingForLegacyApiReference": "מחפשים את תיעוד ה-API הישן? עמוד %1$sתיעוד ה-API הישן%2$s עדיין זמין בזמן שאנו ממשיכים לשפר את תיעוד ה-API החדש. אם משהו חסר או מתנהג באופן בלתי צפוי בגרסה החדשה, %3$sנשמח שתעדכנו אותנו%4$s כדי שנוכל לשפר את החוויה.",
+        "ReportingApiMoreInformation": "מידע נוסף על ממשקי ה-API של Matomo זמין ב%1$sמבוא ל-API של Matomo%2$s וב%3$sתיעוד ה-API של Matomo%4$s.",
+        "ReportingApiReference": "תיעוד API הדיווח",
+        "ReportingApiSummary": "כל הנתונים ב-Matomo זמינים באמצעות ממשקי API פשוטים.",
+        "SwaggerPageConnectToken": "אימות באמצעות אסימון API של Matomo",
+        "SwaggerPagePluginEmpty": "לא הוגדרו תוספים ברשימת ההרשאות של ApiReference.",
+        "SwaggerPageRemoveToken": "הסרת אסימון",
+        "SwaggerPageRequestFailed": "לא ניתן לטעון את רשימת התוספים המורשים.",
+        "SwaggerPageSearchNoResults": "אין תוספים התואמים לחיפוש שלכם.",
+        "SwaggerPageSearchPlaceholder": "חיפוש לפי שם תוסף",
+        "SwaggerPageSpecLoadFailed": "לא ניתן לטעון את מפרט ה-OpenAPI לתוסף זה.",
+        "SwaggerPageSpecNotAvailable": "מפרט ה-OpenAPI עדיין אינו זמין לתוסף זה. %1$sמידע נוסף%2$s",
+        "SwaggerPageTokenConnected": "האסימון חובר",
+        "SwaggerPageTokenConnectedHeading": "אסימון API של Matomo חובר",
+        "UseTryItOutForLiveResponse": "תגובות לדוגמה דורשות הרשאות משתמש-על. יש להשתמש ב-Try it out כדי לראות תגובה חיה.",
+        "UserAuthentication": "אימות משתמש",
+        "UserAuthenticationManageTokens": "אפשר לנהל את אסימוני האימות שלכם בעמוד האבטחה.",
+        "UserAuthenticationUsingTokenAuth": "כדי לבקש נתונים מתוך סקריפט, crontab וכדומה, יש להוסיף את פרמטר כתובת ה-URL‏ '%3$s' לקריאות ה-API של כתובות הדורשות אימות."
     }
 }
