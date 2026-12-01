@@ -1,6 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Cerchi la documentazione di riferimento dell'API precedente? La pagina della %1$sdocumentazione di riferimento dell'API precedente%2$s è ancora disponibile mentre continuiamo a migliorare la nuova documentazione API. Se manca qualcosa o qualcosa non si comporta come previsto in questa nuova versione, %3$sfaccelo sapere%4$s per aiutarci a migliorare l'esperienza.",
+        "ReportingApiMoreInformation": "Maggiori informazioni sulle API di Matomo sono disponibili nell'%1$sIntroduzione all'API di Matomo%2$s e nella %3$sdocumentazione di riferimento dell'API di Matomo%4$s.",
         "ReportingApiReference": "Segnalazione Riferimenti API",
-        "UserAuthentication": "Autenticazione utente"
+        "ReportingApiSummary": "Tutti i dati di Matomo sono disponibili tramite semplici API.",
+        "SwaggerPageConnectToken": "Autenticati con un token API Matomo",
+        "SwaggerPagePluginEmpty": "Nessun plugin è configurato nell'elenco consentito di ApiReference.",
+        "SwaggerPageRemoveToken": "Rimuovi il token",
+        "SwaggerPageRequestFailed": "Impossibile caricare l'elenco dei plugin consentiti.",
+        "SwaggerPageSearchNoResults": "Nessun plugin corrisponde alla tua ricerca.",
+        "SwaggerPageSearchPlaceholder": "Cerca per nome del plugin",
+        "SwaggerPageSpecLoadFailed": "Impossibile caricare la specifica OpenAPI per questo plugin.",
+        "SwaggerPageSpecNotAvailable": "La specifica OpenAPI non è ancora disponibile per questo plugin. %1$sScopri di più%2$s",
+        "SwaggerPageTokenConnected": "Token collegato",
+        "SwaggerPageTokenConnectedHeading": "Token API Matomo collegato",
+        "UseTryItOutForLiveResponse": "Le risposte di esempio richiedono l'accesso Super User. Usa Try it out per vedere una risposta in tempo reale.",
+        "UserAuthentication": "Autenticazione utente",
+        "UserAuthenticationManageTokens": "Puoi gestire i tuoi token di autenticazione nella tua pagina Sicurezza.",
+        "UserAuthenticationUsingTokenAuth": "Se vuoi richiedere dati da uno script, un crontab, ecc., devi aggiungere il parametro URL '%3$s' alle chiamate API per gli URL che richiedono l'autenticazione."
     }
 }
