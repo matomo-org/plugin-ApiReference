@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Felhasználó autentikációja"
+        "LookingForLegacyApiReference": "A régi API-referenciát keresi? A %1$srégi API-referencia%2$s oldala továbbra is elérhető, miközben fejlesztjük az új API-dokumentációt. Ha bármi hiányzik vagy váratlanul viselkedik az új verzióban, %3$sjelezze nekünk%4$s, hogy javíthassunk a használatán.",
+        "ReportingApiMoreInformation": "További információ a Matomo API-jairól a %1$sBevezetés a Matomo API használatába%2$s és a %3$sMatomo API-referencia%4$s oldalakon található.",
+        "ReportingApiReference": "Jelentéskészítési API-referencia",
+        "ReportingApiSummary": "A Matomo összes adata elérhető egyszerű API-kon keresztül.",
+        "SwaggerPageConnectToken": "Hitelesítés Matomo API-token használatával",
+        "SwaggerPagePluginEmpty": "Nincs bővítmény beállítva az ApiReference engedélyezési listáján.",
+        "SwaggerPageRemoveToken": "Token eltávolítása",
+        "SwaggerPageRequestFailed": "A bővítmények engedélyezési listáját nem sikerült betölteni.",
+        "SwaggerPageSearchNoResults": "Nincs a keresésnek megfelelő bővítmény.",
+        "SwaggerPageSearchPlaceholder": "Keresés bővítménynév alapján",
+        "SwaggerPageSpecLoadFailed": "A bővítmény OpenAPI-specifikációját nem sikerült betölteni.",
+        "SwaggerPageSpecNotAvailable": "Ehhez a bővítményhez még nem érhető el OpenAPI-specifikáció. %1$sTovábbi információ%2$s",
+        "SwaggerPageTokenConnected": "Token csatlakoztatva",
+        "SwaggerPageTokenConnectedHeading": "Matomo API-token csatlakoztatva",
+        "UseTryItOutForLiveResponse": "A példaválaszokhoz szuperfelhasználói hozzáférés szükséges. Élő válasz megtekintéséhez használja a Try it out funkciót.",
+        "UserAuthentication": "Felhasználó autentikációja",
+        "UserAuthenticationManageTokens": "A hitelesítési tokenjeit a biztonsági oldalán kezelheti.",
+        "UserAuthenticationUsingTokenAuth": "Ha szkriptből, crontabból vagy hasonló módon szeretne adatokat lekérni, a hitelesítést igénylő URL-címek API-hívásaihoz hozzá kell adnia a(z) „%3$s” URL-paramétert."
     }
 }
