@@ -1,5 +1,8 @@
 ## Changelog
 
+6.0.9
+- Updated translations
+
 6.0.8 - 2026-11-30
 - Updated translations
 - Updated dependencies
