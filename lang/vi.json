@@ -1,6 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Bạn đang tìm tài liệu tham chiếu API cũ? Trang %1$stài liệu tham chiếu API cũ%2$s vẫn có sẵn trong khi chúng tôi tiếp tục cải thiện tài liệu API mới. Nếu có nội dung thiếu hoặc hoạt động ngoài dự kiến trong phiên bản mới này, %3$svui lòng cho chúng tôi biết%4$s để cải thiện trải nghiệm.",
+        "ReportingApiMoreInformation": "Thông tin thêm về các API của Matomo có trong %1$sGiới thiệu về API Matomo%2$s và %3$sTài liệu tham chiếu API Matomo%4$s.",
         "ReportingApiReference": "Tham chiếu API báo cáo",
-        "UserAuthentication": "Xác thực người dùng"
+        "ReportingApiSummary": "Tất cả dữ liệu trong Matomo đều có thể truy cập qua các API đơn giản.",
+        "SwaggerPageConnectToken": "Xác thực bằng mã thông báo API Matomo",
+        "SwaggerPagePluginEmpty": "Chưa có tiện ích nào được cấu hình trong danh sách cho phép ApiReference.",
+        "SwaggerPageRemoveToken": "Xóa mã thông báo",
+        "SwaggerPageRequestFailed": "Không thể tải danh sách tiện ích được phép.",
+        "SwaggerPageSearchNoResults": "Không có tiện ích nào khớp tìm kiếm của bạn.",
+        "SwaggerPageSearchPlaceholder": "Tìm theo tên tiện ích",
+        "SwaggerPageSpecLoadFailed": "Không thể tải đặc tả OpenAPI cho tiện ích này.",
+        "SwaggerPageSpecNotAvailable": "Tiện ích này chưa có đặc tả OpenAPI. %1$sTìm hiểu thêm%2$s",
+        "SwaggerPageTokenConnected": "Đã kết nối mã thông báo",
+        "SwaggerPageTokenConnectedHeading": "Đã kết nối mã thông báo API Matomo",
+        "UseTryItOutForLiveResponse": "Phản hồi mẫu yêu cầu quyền Siêu người dùng. Sử dụng Try it out để xem phản hồi trực tiếp.",
+        "UserAuthentication": "Xác thực người dùng",
+        "UserAuthenticationManageTokens": "Bạn có thể quản lý mã thông báo xác thực trên trang bảo mật của mình.",
+        "UserAuthenticationUsingTokenAuth": "Nếu muốn yêu cầu dữ liệu trong tập lệnh, crontab, v.v., bạn cần thêm tham số URL '%3$s' vào các lệnh gọi API đối với URL yêu cầu xác thực."
     }
 }
