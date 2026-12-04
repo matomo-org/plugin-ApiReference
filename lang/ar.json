@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "مصادقة المستخدم"
+        "LookingForLegacyApiReference": "هل تبحث عن مرجع واجهة برمجة التطبيقات القديم؟ لا تزال صفحة %1$sمرجع واجهة برمجة التطبيقات القديم%2$s متاحة بينما نواصل تحسين التوثيق الجديد لواجهة برمجة التطبيقات. إذا كان هناك أي شيء مفقود أو يعمل بشكل غير متوقع في هذا الإصدار الجديد، %3$sفيُرجى إبلاغنا%4$s حتى نتمكن من تحسين التجربة.",
+        "ReportingApiMoreInformation": "تتوفر معلومات إضافية عن واجهات برمجة تطبيقات Matomo في %1$sمقدمة إلى واجهة برمجة تطبيقات Matomo%2$s و%3$sمرجع واجهة برمجة تطبيقات Matomo%4$s.",
+        "ReportingApiReference": "مرجع واجهة برمجة تطبيقات التقارير",
+        "ReportingApiSummary": "جميع البيانات في Matomo متاحة عبر واجهات برمجة تطبيقات بسيطة.",
+        "SwaggerPageConnectToken": "المصادقة باستخدام رمز واجهة برمجة تطبيقات Matomo",
+        "SwaggerPagePluginEmpty": "لم يتم إعداد أي إضافات في قائمة السماح الخاصة بـ ApiReference.",
+        "SwaggerPageRemoveToken": "إزالة الرمز",
+        "SwaggerPageRequestFailed": "تعذّر تحميل قائمة السماح للإضافات.",
+        "SwaggerPageSearchNoResults": "لا توجد إضافات تطابق بحثك.",
+        "SwaggerPageSearchPlaceholder": "البحث حسب اسم الإضافة",
+        "SwaggerPageSpecLoadFailed": "تعذّر تحميل مواصفة OpenAPI لهذه الإضافة.",
+        "SwaggerPageSpecNotAvailable": "مواصفة OpenAPI غير متاحة لهذه الإضافة بعد. %1$sتعرّف على المزيد%2$s",
+        "SwaggerPageTokenConnected": "تم ربط الرمز",
+        "SwaggerPageTokenConnectedHeading": "تم ربط رمز واجهة برمجة تطبيقات Matomo",
+        "UseTryItOutForLiveResponse": "تتطلب أمثلة الاستجابات صلاحية مستخدم فائق. استخدم Try it out للاطّلاع على استجابة مباشرة.",
+        "UserAuthentication": "مصادقة المستخدم",
+        "UserAuthenticationManageTokens": "يمكنك إدارة رموز المصادقة في صفحة الأمان لديك.",
+        "UserAuthenticationUsingTokenAuth": "إذا أردت طلب البيانات ضمن نص برمجي أو crontab أو غير ذلك، فيجب إضافة معلمة عنوان URL '%3$s' إلى استدعاءات واجهة برمجة التطبيقات لعناوين URL التي تتطلب المصادقة."
     }
 }
