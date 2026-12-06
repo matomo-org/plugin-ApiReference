@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "การรับรองความถูกต้องของผู้ใช้"
+        "LookingForLegacyApiReference": "กำลังมองหาเอกสารอ้างอิง API แบบเดิมอยู่หรือไม่? หน้า%1$sเอกสารอ้างอิง API แบบเดิม%2$sยังคงพร้อมใช้งานระหว่างที่เราปรับปรุงเอกสาร API แบบใหม่ หากมีข้อมูลขาดหายหรือมีสิ่งใดทำงานผิดจากที่คาดไว้ในเวอร์ชันใหม่นี้ %3$sโปรดแจ้งให้เราทราบ%4$sเพื่อให้เราปรับปรุงประสบการณ์ใช้งาน",
+        "ReportingApiMoreInformation": "ดูข้อมูลเพิ่มเติมเกี่ยวกับ API ของ Matomo ได้ใน%1$sบทนำเกี่ยวกับ Matomo API%2$s และ%3$sเอกสารอ้างอิง Matomo API%4$s",
+        "ReportingApiReference": "เอกสารอ้างอิง API รายงาน",
+        "ReportingApiSummary": "ข้อมูลทั้งหมดใน Matomo เข้าถึงได้ผ่าน API ที่ใช้งานง่าย",
+        "SwaggerPageConnectToken": "ยืนยันตัวตนด้วยโทเค็น Matomo API",
+        "SwaggerPagePluginEmpty": "ไม่มีปลั๊กอินที่กำหนดค่าไว้ในรายการที่อนุญาตของ ApiReference",
+        "SwaggerPageRemoveToken": "นำโทเค็นออก",
+        "SwaggerPageRequestFailed": "ไม่สามารถโหลดรายการปลั๊กอินที่อนุญาตได้",
+        "SwaggerPageSearchNoResults": "ไม่มีปลั๊กอินที่ตรงกับการค้นหา",
+        "SwaggerPageSearchPlaceholder": "ค้นหาตามชื่อปลั๊กอิน",
+        "SwaggerPageSpecLoadFailed": "ไม่สามารถโหลดข้อกำหนด OpenAPI สำหรับปลั๊กอินนี้ได้",
+        "SwaggerPageSpecNotAvailable": "ยังไม่มีข้อกำหนด OpenAPI สำหรับปลั๊กอินนี้ %1$sเรียนรู้เพิ่มเติม%2$s",
+        "SwaggerPageTokenConnected": "เชื่อมต่อโทเค็นแล้ว",
+        "SwaggerPageTokenConnectedHeading": "เชื่อมต่อโทเค็น Matomo API แล้ว",
+        "UseTryItOutForLiveResponse": "การตอบกลับตัวอย่างต้องใช้สิทธิ์ผู้ใช้ระดับสูง ใช้ Try it out เพื่อดูการตอบกลับจริง",
+        "UserAuthentication": "การรับรองความถูกต้องของผู้ใช้",
+        "UserAuthenticationManageTokens": "คุณจัดการโทเค็นยืนยันตัวตนได้ในหน้าความปลอดภัย",
+        "UserAuthenticationUsingTokenAuth": "หากต้องการขอข้อมูลผ่านสคริปต์ crontab หรือวิธีอื่นๆ คุณต้องเพิ่มพารามิเตอร์ URL '%3$s' ในการเรียก API สำหรับ URL ที่ต้องยืนยันตัวตน"
     }
 }
