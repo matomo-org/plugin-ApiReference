@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Kasutaja autentimine"
+        "LookingForLegacyApiReference": "Kas otsid varasemat API teatmikku? %1$sVarasema API teatmiku%2$s leht on endiselt saadaval, kuni jätkame uue API dokumentatsiooni täiustamist. Kui selles uues versioonis midagi puudub või käitub ootamatult, %3$sanna meile teada%4$s, et saaksime kasutuskogemust parandada.",
+        "ReportingApiMoreInformation": "Lisateavet Matomo API-de kohta leiad %1$sMatomo API sissejuhatusest%2$s ja %3$sMatomo API teatmikust%4$s.",
+        "ReportingApiReference": "Aruandluse API teatmik",
+        "ReportingApiSummary": "Kõik Matomo andmed on saadaval lihtsate API-de kaudu.",
+        "SwaggerPageConnectToken": "Autendi Matomo API autentimistõendiga",
+        "SwaggerPagePluginEmpty": "ApiReference'i lubamisloendis pole seadistatud ühtegi lisatarkvara.",
+        "SwaggerPageRemoveToken": "Eemalda autentimistõend",
+        "SwaggerPageRequestFailed": "Lisatarkvara lubamisloendit ei saanud laadida.",
+        "SwaggerPageSearchNoResults": "Ükski lisatarkvara ei vasta sinu otsingule.",
+        "SwaggerPageSearchPlaceholder": "Otsi lisatarkvara nime järgi",
+        "SwaggerPageSpecLoadFailed": "Selle lisatarkvara OpenAPI spetsifikatsiooni ei saanud laadida.",
+        "SwaggerPageSpecNotAvailable": "Selle lisatarkvara OpenAPI spetsifikatsioon pole veel saadaval. %1$sLoe lähemalt%2$s",
+        "SwaggerPageTokenConnected": "Autentimistõend ühendatud",
+        "SwaggerPageTokenConnectedHeading": "Matomo API autentimistõend ühendatud",
+        "UseTryItOutForLiveResponse": "Näidisvastused nõuavad superkasutaja õigusi. Reaalajas vastuse nägemiseks kasuta nuppu „Try it out“.",
+        "UserAuthentication": "Kasutaja autentimine",
+        "UserAuthenticationManageTokens": "Saad oma autentimistõendeid hallata turvalisuse lehel.",
+        "UserAuthenticationUsingTokenAuth": "Kui soovid küsida andmeid skriptist, crontab'ist või mujalt, pead autentimist nõudvate URL-ide API-kutsetele lisama URL-i parameetri '%3$s'."
     }
 }
