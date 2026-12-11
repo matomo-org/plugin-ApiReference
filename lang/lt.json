@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Naudotojo autentifikavimas"
+        "LookingForLegacyApiReference": "Ieškote senojo API žinyno? %1$sSenojo API žinyno%2$s puslapis vis dar pasiekiamas, kol tobuliname naująją API dokumentaciją. Jei šioje naujoje versijoje ko nors trūksta arba kas nors veikia netikėtai, %3$spraneškite mums%4$s, kad galėtume ją pagerinti.",
+        "ReportingApiMoreInformation": "Daugiau informacijos apie Matomo API rasite %1$sMatomo API įvade%2$s ir %3$sMatomo API žinyne%4$s.",
+        "ReportingApiReference": "Ataskaitų API žinynas",
+        "ReportingApiSummary": "Visi Matomo duomenys pasiekiami per paprastas API.",
+        "SwaggerPageConnectToken": "Autentifikuotis naudojant Matomo API prieigos raktą",
+        "SwaggerPagePluginEmpty": "ApiReference leidžiamų įskiepių sąraše nesukonfigūruotas nė vienas įskiepis.",
+        "SwaggerPageRemoveToken": "Pašalinti prieigos raktą",
+        "SwaggerPageRequestFailed": "Nepavyko įkelti leidžiamų įskiepių sąrašo.",
+        "SwaggerPageSearchNoResults": "Nė vienas įskiepis neatitinka jūsų paieškos.",
+        "SwaggerPageSearchPlaceholder": "Ieškoti pagal įskiepio pavadinimą",
+        "SwaggerPageSpecLoadFailed": "Nepavyko įkelti šio įskiepio OpenAPI specifikacijos.",
+        "SwaggerPageSpecNotAvailable": "Šio įskiepio OpenAPI specifikacija dar nepasiekiama. %1$sSužinoti daugiau%2$s",
+        "SwaggerPageTokenConnected": "Prieigos raktas prijungtas",
+        "SwaggerPageTokenConnectedHeading": "Matomo API prieigos raktas prijungtas",
+        "UseTryItOutForLiveResponse": "Atsakymų pavyzdžiams reikalinga supernaudotojo prieiga. Naudokite „Try it out“, kad pamatytumėte tikrąjį atsakymą.",
+        "UserAuthentication": "Naudotojo autentifikavimas",
+        "UserAuthenticationManageTokens": "Autentifikavimo prieigos raktus galite tvarkyti savo saugumo puslapyje.",
+        "UserAuthenticationUsingTokenAuth": "Jei norite gauti duomenis scenarijuje, crontab užduotyje ir pan., prie API užklausų URL, kuriems reikalingas autentifikavimas, turite pridėti URL parametrą '%3$s'."
     }
 }
