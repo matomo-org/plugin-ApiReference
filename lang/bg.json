@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Търсите старата справка за API? Страницата със %1$sстарата справка за API%2$s все още е достъпна, докато продължаваме да подобряваме новата документация за API. Ако нещо липсва или се държи неочаквано в тази нова версия, %3$sуведомете ни%4$s, за да можем да подобрим работата с нея.",
         "ReportingApiMoreInformation": "Повече информация за API на Matomo, достъпна във %1$sВъведение в Matomo API%2$s и %3$sMatomo API Reference%4$s.",
         "ReportingApiReference": "Справка за API за отчитане",
-        "UserAuthentication": "Удостоверяване на потребителя"
+        "ReportingApiSummary": "Всички данни в Matomo са достъпни чрез лесни за използване API.",
+        "SwaggerPageConnectToken": "Удостоверяване с API токен на Matomo",
+        "SwaggerPagePluginEmpty": "Няма конфигурирани приставки в списъка с разрешени приставки на ApiReference.",
+        "SwaggerPageRemoveToken": "Премахване на токена",
+        "SwaggerPageRequestFailed": "Списъкът с разрешени приставки не можа да бъде зареден.",
+        "SwaggerPageSearchNoResults": "Няма приставки, съответстващи на търсенето Ви.",
+        "SwaggerPageSearchPlaceholder": "Търсене по име на приставка",
+        "SwaggerPageSpecLoadFailed": "Спецификацията OpenAPI за тази приставка не можа да бъде заредена.",
+        "SwaggerPageSpecNotAvailable": "Спецификацията OpenAPI за тази приставка все още не е достъпна. %1$sНаучете повече%2$s",
+        "SwaggerPageTokenConnected": "Токенът е свързан",
+        "SwaggerPageTokenConnectedHeading": "API токенът на Matomo е свързан",
+        "UseTryItOutForLiveResponse": "Примерните отговори изискват достъп на привилегирован потребител. Използвайте Try it out, за да видите отговор в реално време.",
+        "UserAuthentication": "Удостоверяване на потребителя",
+        "UserAuthenticationManageTokens": "Можете да управлявате токените си за удостоверяване на страницата за сигурност.",
+        "UserAuthenticationUsingTokenAuth": "Ако искате да заявявате данни чрез скрипт, crontab и т.н., трябва да добавите URL параметъра '%3$s' към API извикванията за URL адреси, които изискват удостоверяване."
     }
 }
