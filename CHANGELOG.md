@@ -2,6 +2,7 @@
 
 6.0.10
 - Updated translations
+- Updated dependencies
 
 6.0.9 - 2026-12-07
 - Updated translations
