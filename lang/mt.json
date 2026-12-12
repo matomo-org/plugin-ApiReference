@@ -1,1 +1,22 @@
-{}
+{
+    "ApiReference": {
+        "LookingForLegacyApiReference": "Qed tfittex ir-referenza l-qadima tal-API? Il-paġna tar-%1$sreferenza l-qadima tal-API%2$s għadha disponibbli waqt li nkomplu ntejbu d-dokumentazzjoni l-ġdida tal-API. Jekk xi ħaġa tkun nieqsa jew ma taħdimx kif mistenni f'din il-verżjoni l-ġdida, %3$sjekk jogħġbok għarrafna%4$s biex inkunu nistgħu ntejbu l-esperjenza.",
+        "ReportingApiMoreInformation": "Aktar informazzjoni dwar l-APIs ta' Matomo hija disponibbli fl-%1$sIntroduzzjoni għall-API ta' Matomo%2$s u fir-%3$sReferenza tal-API ta' Matomo%4$s.",
+        "ReportingApiReference": "Referenza tal-API tar-Rapportar",
+        "ReportingApiSummary": "Id-data kollha f'Matomo hija disponibbli permezz ta' APIs sempliċi.",
+        "SwaggerPageConnectToken": "Awtentika b'token tal-API ta' Matomo",
+        "SwaggerPagePluginEmpty": "M'hemm l-ebda plugin ikkonfigurat fil-lista tal-plugins permessi tal-ApiReference.",
+        "SwaggerPageRemoveToken": "Neħħi t-token",
+        "SwaggerPageRequestFailed": "Il-lista tal-plugins permessi ma setgħetx tiġi mgħobbija.",
+        "SwaggerPageSearchNoResults": "L-ebda plugin ma jaqbel mat-tfittxija tiegħek.",
+        "SwaggerPageSearchPlaceholder": "Fittex skont l-isem tal-plugin",
+        "SwaggerPageSpecLoadFailed": "L-ispeċifikazzjoni OpenAPI ma setgħetx tiġi mgħobbija għal dan il-plugin.",
+        "SwaggerPageSpecNotAvailable": "L-ispeċifikazzjoni OpenAPI għadha mhix disponibbli għal dan il-plugin. %1$sItgħallem aktar%2$s",
+        "SwaggerPageTokenConnected": "Token konness",
+        "SwaggerPageTokenConnectedHeading": "Token tal-API ta' Matomo konness",
+        "UseTryItOutForLiveResponse": "Ir-risposti ta' eżempju jeħtieġu aċċess ta' Superutent. Uża Try it out biex tara risposta f'ħin reali.",
+        "UserAuthentication": "Awtentikazzjoni tal-utent",
+        "UserAuthenticationManageTokens": "Tista' timmaniġġja t-tokens tal-awtentikazzjoni tiegħek fil-paġna tas-sigurtà tiegħek.",
+        "UserAuthenticationUsingTokenAuth": "Jekk trid titlob data minn ġo script, crontab, eċċ., trid iżżid il-parametru tal-URL '%3$s' mas-sejħiet tal-API għall-URLs li jeħtieġu awtentikazzjoni."
+    }
+}
