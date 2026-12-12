@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Szukasz poprzedniej dokumentacji API? Strona %1$spoprzedniej dokumentacji API%2$s pozostaje dostępna, podczas gdy nadal ulepszamy nową dokumentację API. Jeśli w nowej wersji czegoś brakuje lub coś działa nieoczekiwanie, %3$spoinformuj nas o tym%4$s, abyśmy mogli ją ulepszyć.",
         "ReportingApiMoreInformation": "Dodatkowe informacje o API Matomo dostępne są w %1$sWprowadzenie do API Matomo%2$s i %3$sMatomo API Reference%4$s.",
         "ReportingApiReference": "Referencje API Raportów",
-        "UserAuthentication": "Uwierzytelnianie użytkownika"
+        "ReportingApiSummary": "Wszystkie dane w Matomo są dostępne przez proste interfejsy API.",
+        "SwaggerPageConnectToken": "Uwierzytelnij się tokenem API Matomo",
+        "SwaggerPagePluginEmpty": "Na liście dozwolonych wtyczek ApiReference nie skonfigurowano żadnych wtyczek.",
+        "SwaggerPageRemoveToken": "Usuń token",
+        "SwaggerPageRequestFailed": "Nie można załadować listy dozwolonych wtyczek.",
+        "SwaggerPageSearchNoResults": "Żadna wtyczka nie pasuje do wyszukiwania.",
+        "SwaggerPageSearchPlaceholder": "Szukaj według nazwy wtyczki",
+        "SwaggerPageSpecLoadFailed": "Nie można załadować specyfikacji OpenAPI dla tej wtyczki.",
+        "SwaggerPageSpecNotAvailable": "Specyfikacja OpenAPI nie jest jeszcze dostępna dla tej wtyczki. %1$sDowiedz się więcej%2$s",
+        "SwaggerPageTokenConnected": "Token połączony",
+        "SwaggerPageTokenConnectedHeading": "Token API Matomo połączony",
+        "UseTryItOutForLiveResponse": "Przykładowe odpowiedzi wymagają uprawnień Super Użytkownika. Użyj opcji Try it out, aby zobaczyć odpowiedź na żywo.",
+        "UserAuthentication": "Uwierzytelnianie użytkownika",
+        "UserAuthenticationManageTokens": "Tokenami uwierzytelniającymi możesz zarządzać na swojej stronie Bezpieczeństwo.",
+        "UserAuthenticationUsingTokenAuth": "Jeśli chcesz pobierać dane w skrypcie, zadaniu crontab itp., musisz dodać parametr adresu URL '%3$s' do wywołań API dla adresów URL wymagających uwierzytelniania."
     }
 }
