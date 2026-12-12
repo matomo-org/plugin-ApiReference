@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Lietotāja autentifikācija"
+        "LookingForLegacyApiReference": "Vai meklējat iepriekšējo API uzziņu? Lapa %1$sIepriekšējā API uzziņa%2$s joprojām ir pieejama, kamēr turpinām uzlabot jauno API dokumentāciju. Ja šajā jaunajā versijā kaut kas trūkst vai nedarbojas, kā paredzēts, %3$slūdzu, informējiet mūs%4$s, lai varam uzlabot lietošanas pieredzi.",
+        "ReportingApiMoreInformation": "Papildinformācija par Matomo API ir pieejama sadaļās %1$sIevads Matomo API%2$s un %3$sMatomo API uzziņa%4$s.",
+        "ReportingApiReference": "Ziņošanas API uzziņa",
+        "ReportingApiSummary": "Visi Matomo dati ir pieejami, izmantojot vienkāršas API.",
+        "SwaggerPageConnectToken": "Autentificēties ar Matomo API žetonu",
+        "SwaggerPagePluginEmpty": "ApiReference atļauto sarakstā nav konfigurēts neviens spraudnis.",
+        "SwaggerPageRemoveToken": "Noņemt žetonu",
+        "SwaggerPageRequestFailed": "Neizdevās ielādēt spraudņu atļauto sarakstu.",
+        "SwaggerPageSearchNoResults": "Neviens spraudnis neatbilst jūsu meklējumam.",
+        "SwaggerPageSearchPlaceholder": "Meklēt pēc spraudņa nosaukuma",
+        "SwaggerPageSpecLoadFailed": "Neizdevās ielādēt šī spraudņa OpenAPI specifikāciju.",
+        "SwaggerPageSpecNotAvailable": "Šī spraudņa OpenAPI specifikācija vēl nav pieejama. %1$sUzzināt vairāk%2$s",
+        "SwaggerPageTokenConnected": "Žetons pievienots",
+        "SwaggerPageTokenConnectedHeading": "Matomo API žetons pievienots",
+        "UseTryItOutForLiveResponse": "Atbilžu piemēriem nepieciešama galvenā lietotāja piekļuve. Izmantojiet Try it out, lai redzētu reālu atbildi.",
+        "UserAuthentication": "Lietotāja autentifikācija",
+        "UserAuthenticationManageTokens": "Autentifikācijas žetonus varat pārvaldīt savā drošības lapā.",
+        "UserAuthenticationUsingTokenAuth": "Ja vēlaties pieprasīt datus skriptā, crontab u. tml., API izsaukumiem, kuru URL nepieciešama autentifikācija, jāpievieno URL parametrs '%3$s'."
     }
 }
