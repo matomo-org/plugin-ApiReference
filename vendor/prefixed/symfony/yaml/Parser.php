@@ -46,7 +46,6 @@ class Parser
     private int $linesIndentation = 0;
     private ?array $linesIndentations = null;
     private array $replacedLines = [];
-    private array $commentIndentations = [];
     public function __construct(int $maxNestingLevel = self::DEFAULT_MAX_NESTING_LEVEL, int $maxAliasesForCollections = self::DEFAULT_MAX_ALIASES_FOR_COLLECTIONS)
     {
         if ($maxNestingLevel < 1) {
@@ -159,7 +158,7 @@ class Parser
             } while ($this->isCurrentLineEmpty());
         }
         do {
-            if ($this->isCurrentLineEmpty()) {
+            if ($this->isCurrentLineEmpty() || ' ' === $this->currentLine[0] && '' === trim($this->currentLine, " \t")) {
                 continue;
             }
             // tab?
@@ -225,7 +224,7 @@ class Parser
                 }
             } elseif (self::preg_match('#^(?P<key>(?:![^\\s]++\\s++)?(?:' . Inline::REGEX_QUOTED_STRING . '|[^ \'"\\[\\{!](?:[^ :]++| ++(?!:(?:[ \\t]|$))|:(?![ \\t]|$))*+)|![^\\s]++(?= +\\:)) *+\\:(( |\\t)++(?P<value>.+))?$#u', rtrim($this->currentLine), $values) && (!str_contains($values['key'], ' #') || \in_array($values['key'][0], ['"', "'"], \true))) {
                 if ($context && 'sequence' == $context) {
-                    throw new ParseException('You cannot define a mapping item when in a sequence.', $this->currentLineNb + 1, $this->currentLine, $this->filename);
+                    throw new ParseException('You cannot define a mapping item when in a sequence.', $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
                 }
                 $context = 'mapping';
                 if ($hasContentOnStartMarkerLine && 0 === $this->currentLineNb) {
@@ -264,7 +263,7 @@ class Parser
                         }
                         if (!\array_key_exists($refName, $this->refs)) {
                             if (\false !== ($pos = array_search($refName, $this->refsBeingParsed, \true))) {
-                                throw new ParseException(\sprintf('Circular reference [%s] detected for reference "%s".', implode(', ', array_merge(\array_slice($this->refsBeingParsed, $pos), [$refName])), $refName), $this->currentLineNb + 1, $this->currentLine, $this->filename);
+                                throw new ParseException(\sprintf('Circular reference [%s] detected for reference "%s".', implode(', ', array_merge(\array_slice($this->refsBeingParsed, $pos), [$refName])), $refName), $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
                             }
                             throw new ParseException(\sprintf('Reference "%s" does not exist.', $refName), $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
                         }
@@ -285,7 +284,12 @@ class Parser
                         } else {
                             $value = $this->getNextEmbedBlock();
                         }
-                        $parsed = $this->parseBlock($currentLineNumber + 1, $value, $flags);
+                        // a flow collection can span several lines
+                        if (isset($values['value'][0]) && ('{' === $value[0] || '[' === $value[0])) {
+                            $parsed = $this->parseValue($value, $flags, $context);
+                        } else {
+                            $parsed = $this->parseBlock($currentLineNumber + 1, $value, $flags);
+                        }
                         if (\is_array($value)) {
                             $block = $value;
                             $value = fn() => $this->getBlockText($block);
@@ -352,6 +356,9 @@ class Parser
                             $this->getState()->anchorNodeCounts[$refMatches['ref']] = $this->getState()->nodeCount - $nodeCount;
                             if (Yaml::PARSE_OBJECT_FOR_MAP & $flags && $value instanceof \stdClass) {
                                 $value = (array) $value;
+                            }
+                            if (!\is_array($value)) {
+                                throw new ParseException('YAML merge keys used with a scalar value instead of an array.', $realCurrentLineNbKey + 1, $this->currentLine, $this->filename);
                             }
                             $data += $value;
                         } elseif ($allowOverwrite || !isset($data[$key])) {
@@ -489,7 +496,7 @@ class Parser
                         }
                     }
                     try {
-                        return Inline::parse(trim($value), 0, $this->refs, $this->state);
+                        return Inline::parse(trim($value), $flags, $this->refs, $this->state);
                     } catch (ParseException) {
                         // fall-through to the ParseException thrown below
                     }
@@ -592,14 +599,13 @@ class Parser
                 } else {
                     $newIndent = $this->getCurrentLineIndentation();
                     $nextContentLine = substr($this->currentLine, $newIndent);
+                    if (0 === $newIndent && !$this->isStringUnIndentedCollectionItem()) {
+                        throw new ParseException('Indentation problem.', $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
+                    }
                 }
             } while (!$EOF && null === $newIndent);
             for ($i = 0; $i < $movements; ++$i) {
                 $this->moveToPreviousLine();
-            }
-            $unindentedEmbedBlock = $this->isStringUnIndentedCollectionItem();
-            if (!$this->isCurrentLineEmpty() && 0 === $newIndent && !$unindentedEmbedBlock) {
-                throw new ParseException('Indentation problem.', $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
             }
         } else {
             $newIndent = $indentation;
@@ -607,7 +613,9 @@ class Parser
         $data = [];
         if ($this->getCurrentLineIndentation() >= $newIndent) {
             $data[] = substr($this->currentLine, $newIndent ?? 0);
-        } elseif ($this->isCurrentLineEmpty() || $this->isCurrentLineComment()) {
+        } elseif ($this->isCurrentLineComment()) {
+            $data[] = ltrim($this->currentLine, ' ');
+        } elseif ($this->isCurrentLineEmpty()) {
             $data[] = $this->currentLine;
         } else {
             $this->moveToPreviousLine();
@@ -621,13 +629,13 @@ class Parser
             return '';
         }
         $isItUnindentedCollection = $this->isStringUnIndentedCollectionItem();
-        $isItComment = $this->isCurrentLineComment();
+        $isItComment = $this->isCurrentLineEmpty();
         $firstLineNumber = $this->currentLineNb;
         $inPlace = \false;
         while ($this->moveToNextLine()) {
             if ($isItComment && !$isItUnindentedCollection) {
                 $isItUnindentedCollection = $this->isStringUnIndentedCollectionItem();
-                $isItComment = $this->isCurrentLineComment();
+                $isItComment = $this->isCurrentLineEmpty();
             }
             if (null !== $this->nextLineNumbers) {
                 $lineNumber = $this->nextLineNumbers[$this->linesOffset + $this->currentLineNb];
@@ -655,7 +663,7 @@ class Parser
             if ($indent >= $newIndent) {
                 $data[] = substr($this->currentLine, $newIndent ?? 0);
             } elseif ($this->isCurrentLineComment()) {
-                $data[] = $this->currentLine;
+                $data[] = ltrim($this->currentLine, ' ');
             } elseif (0 == $indent) {
                 $this->moveToPreviousLine();
                 break;
@@ -677,8 +685,8 @@ class Parser
         if ('' === trim($line, ' ') || \strlen($line) - \strlen(ltrim($line, ' ')) >= $indentation) {
             return (string) substr($line, $indentation ?? 0);
         }
-        // a comment line that is less indented than the block is kept as is
-        return $line;
+        // a comment line that is less indented than the block cannot be part of a block scalar
+        return ltrim($line, ' ');
     }
     /**
      * Describes the lines of a nested block, so that they are read in place.
@@ -828,16 +836,8 @@ class Parser
         if (!isset($line[$indentation])) {
             return '';
         }
-        // a comment line that is less indented than a block is kept as is by that block
-        if (!isset($this->commentIndentations[$indentation])) {
-            $this->commentIndentations[$indentation] = 0;
-            foreach ($this->linesIndentations as $blockIndentation) {
-                if ($indentation - $this->commentIndentations[$indentation] >= $blockIndentation) {
-                    $this->commentIndentations[$indentation] += $blockIndentation;
-                }
-            }
-        }
-        return substr($line, $this->commentIndentations[$indentation]);
+        // a comment line that is less indented than the block cannot be part of a block scalar
+        return substr($line, $indentation);
     }
     private function getLines() : array
     {
@@ -895,9 +895,9 @@ class Parser
             }
             if (!\array_key_exists($value, $this->refs)) {
                 if (\false !== ($pos = array_search($value, $this->refsBeingParsed, \true))) {
-                    throw new ParseException(\sprintf('Circular reference [%s] detected for reference "%s".', implode(', ', array_merge(\array_slice($this->refsBeingParsed, $pos), [$value])), $value), $this->currentLineNb + 1, $this->currentLine, $this->filename);
+                    throw new ParseException(\sprintf('Circular reference [%s] detected for reference "%s".', implode(', ', array_merge(\array_slice($this->refsBeingParsed, $pos), [$value])), $value), $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
                 }
-                throw new ParseException(\sprintf('Reference "%s" does not exist.', $value), $this->currentLineNb + 1, $this->currentLine, $this->filename);
+                throw new ParseException(\sprintf('Reference "%s" does not exist.', $value), $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
             }
             $this->getState()->countAlias($value, $this->refs[$value], $this->getRealCurrentLineNb() + 1, $this->currentLine, $this->filename);
             return $this->refs[$value];
