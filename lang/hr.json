@@ -1,1 +1,22 @@
-{}
+{
+    "ApiReference": {
+        "LookingForLegacyApiReference": "Tražite staru referentnu dokumentaciju API-ja? Stranica %1$sstare referentne dokumentacije API-ja%2$s i dalje je dostupna dok poboljšavamo novu dokumentaciju API-ja. Ako nešto nedostaje ili se u novoj verziji ponaša neočekivano, %3$sjavite nam%4$s kako bismo poboljšali iskustvo.",
+        "ReportingApiMoreInformation": "Više informacija o Matomovim API-jima dostupno je u %1$sUvodu u Matomo API%2$s i %3$sreferentnoj dokumentaciji Matomo API-ja%4$s.",
+        "ReportingApiReference": "Referentna dokumentacija API-ja za izvještavanje",
+        "ReportingApiSummary": "Svi podaci u Matomu dostupni su putem jednostavnih API-ja.",
+        "SwaggerPageConnectToken": "Autentificiraj se tokenom Matomo API-ja",
+        "SwaggerPagePluginEmpty": "Nijedan dodatak nije konfiguriran na popisu dopuštenih dodataka ApiReference.",
+        "SwaggerPageRemoveToken": "Ukloni token",
+        "SwaggerPageRequestFailed": "Popis dopuštenih dodataka nije bilo moguće učitati.",
+        "SwaggerPageSearchNoResults": "Nijedan dodatak ne odgovara vašem pretraživanju.",
+        "SwaggerPageSearchPlaceholder": "Pretraži prema nazivu dodatka",
+        "SwaggerPageSpecLoadFailed": "OpenAPI specifikaciju nije bilo moguće učitati za ovaj dodatak.",
+        "SwaggerPageSpecNotAvailable": "OpenAPI specifikacija još nije dostupna za ovaj dodatak. %1$sSaznajte više%2$s",
+        "SwaggerPageTokenConnected": "Token je povezan",
+        "SwaggerPageTokenConnectedHeading": "Token Matomo API-ja je povezan",
+        "UseTryItOutForLiveResponse": "Primjeri odgovora zahtijevaju superkorisnički pristup. Upotrijebite Try it out da biste vidjeli odgovor uživo.",
+        "UserAuthentication": "Autentifikacija korisnika",
+        "UserAuthenticationManageTokens": "Autentifikacijskim tokenima možete upravljati na svojoj sigurnosnoj stranici.",
+        "UserAuthenticationUsingTokenAuth": "Ako želite dohvaćati podatke u skripti, crontabu i slično, API pozivima za URL-ove koji zahtijevaju autentifikaciju morate dodati URL parametar '%3$s'."
+    }
+}
