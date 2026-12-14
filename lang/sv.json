@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Letar du efter den äldre API-referensen? Sidan %1$säldre API-referens%2$s är fortfarande tillgänglig medan vi fortsätter att förbättra den nya API-dokumentationen. Om något saknas eller inte fungerar som förväntat i den nya versionen, %3$shör av dig till oss%4$s så att vi kan förbättra upplevelsen.",
         "ReportingApiMoreInformation": "Mer information om Matomo API:er finns i %1$sIntroduktion till Matomo API%2$s och %3$sMatomo API Reference%4$s.",
         "ReportingApiReference": "Rapporterings-API referens",
-        "UserAuthentication": "Användarautentisering"
+        "ReportingApiSummary": "All data i Matomo är tillgänglig via enkla API:er.",
+        "SwaggerPageConnectToken": "Autentisera med en API-token för Matomo",
+        "SwaggerPagePluginEmpty": "Inga plugins är konfigurerade i vitlistan för ApiReference.",
+        "SwaggerPageRemoveToken": "Ta bort token",
+        "SwaggerPageRequestFailed": "Vitlistan för plugins kunde inte laddas.",
+        "SwaggerPageSearchNoResults": "Inga plugins matchar din sökning.",
+        "SwaggerPageSearchPlaceholder": "Sök efter pluginnamn",
+        "SwaggerPageSpecLoadFailed": "OpenAPI-specifikationen kunde inte laddas för det här pluginet.",
+        "SwaggerPageSpecNotAvailable": "OpenAPI-specifikationen är inte tillgänglig för det här pluginet än. %1$sLäs mer%2$s",
+        "SwaggerPageTokenConnected": "Token ansluten",
+        "SwaggerPageTokenConnectedHeading": "API-token för Matomo ansluten",
+        "UseTryItOutForLiveResponse": "Exempelsvar kräver Superbehörighet. Använd Try it out för att se ett direktsvar.",
+        "UserAuthentication": "Användarautentisering",
+        "UserAuthenticationManageTokens": "Du kan hantera dina autentiseringstoken på din säkerhetssida.",
+        "UserAuthenticationUsingTokenAuth": "Om du vill efterfråga data i ett skript, en crontab osv. måste du lägga till URL-parametern '%3$s' i API-anropen för URL:er som kräver autentisering."
     }
 }

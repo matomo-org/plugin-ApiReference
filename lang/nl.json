@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Op zoek naar de oude API-referentie? De pagina met de %1$soude API-referentie%2$s is nog beschikbaar terwijl we de nieuwe API-documentatie verder verbeteren. Als er iets ontbreekt of zich onverwacht gedraagt in deze nieuwe versie, %3$slaat het ons dan weten%4$s zodat we de ervaring kunnen verbeteren.",
         "ReportingApiMoreInformation": "Meer informatie over de Matomo API's zijn beschikbaar in de %1$sIntroductie voor de Matomo API%2$s en de %3$sMatomo API referentiegids%4$s.",
         "ReportingApiReference": "Rapportage API verwijzing",
-        "UserAuthentication": "Gebruikers authenticatie"
+        "ReportingApiSummary": "Alle gegevens in Matomo zijn beschikbaar via eenvoudige API's.",
+        "SwaggerPageConnectToken": "Authenticeren met een Matomo API-token",
+        "SwaggerPagePluginEmpty": "Er zijn geen plugins geconfigureerd in de ApiReference-whitelist.",
+        "SwaggerPageRemoveToken": "Token verwijderen",
+        "SwaggerPageRequestFailed": "De pluginwhitelist kon niet worden geladen.",
+        "SwaggerPageSearchNoResults": "Geen plugins gevonden die overeenkomen met uw zoekopdracht.",
+        "SwaggerPageSearchPlaceholder": "Zoeken op pluginnaam",
+        "SwaggerPageSpecLoadFailed": "De OpenAPI-specificatie kon niet worden geladen voor deze plugin.",
+        "SwaggerPageSpecNotAvailable": "De OpenAPI-specificatie is nog niet beschikbaar voor deze plugin. %1$sLees meer%2$s",
+        "SwaggerPageTokenConnected": "Token verbonden",
+        "SwaggerPageTokenConnectedHeading": "Matomo API-token verbonden",
+        "UseTryItOutForLiveResponse": "Voorbeeldantwoorden vereisen superuser-toegang. Gebruik Try it out om een live antwoord te zien.",
+        "UserAuthentication": "Gebruikers authenticatie",
+        "UserAuthenticationManageTokens": "U kunt uw authenticatietokens beheren op uw beveiligingspagina.",
+        "UserAuthenticationUsingTokenAuth": "Als u gegevens wilt opvragen via een script, een crontab, enz., moet u de URL-parameter '%3$s' toevoegen aan de API-verzoeken voor URL's die authenticatie vereisen."
     }
 }
