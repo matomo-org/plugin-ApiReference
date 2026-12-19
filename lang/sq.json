@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Po kërkoni referencën e dikurshme të API-t? Faqja %1$sreferencë e dikurshme API%2$s është ende e passhme, ndërkohë që vazhdojmë të përmirësojmë dokumentimin e ri të API-t. Nëse në këtë version të ri mungon diçka, ose diçka sillet papritur, %3$sju lutemi, na e bëni të ditur%4$s, që të mund ta përmirësojmë punën me të.",
         "ReportingApiMoreInformation": "Më tepër hollësi rreth API-sh të Matomo-s gjeni te %1$s Hyrje në API-t e Matomo-s %2$s dhe %3$s Referencë API-sh Matomo %4$s.",
         "ReportingApiReference": "Referencë API Raportimesh",
-        "UserAuthentication": "Mirëfilltësim përdoruesi"
+        "ReportingApiSummary": "Në Matomo krejt të dhënat mund të kihen përmes API-sh të thjeshta.",
+        "SwaggerPageConnectToken": "Mirëfilltësohuni me një token API Matomo",
+        "SwaggerPagePluginEmpty": "S’ka shtojca të formësuara te lista e lejimeve të ApiReference.",
+        "SwaggerPageRemoveToken": "Hiqe token-in",
+        "SwaggerPageRequestFailed": "S’u ngarkua dot lista e lejimeve për shtojcat.",
+        "SwaggerPageSearchNoResults": "S’ka shtojca që përputhen me kërkimin tuaj.",
+        "SwaggerPageSearchPlaceholder": "Kërkoni sipas emri shtojce",
+        "SwaggerPageSpecLoadFailed": "Specifikimi OpenAPI për këtë shtojcë s’u ngarkua dot.",
+        "SwaggerPageSpecNotAvailable": "Specifikimi OpenAPI për këtë shtojcë s’është ende i passhëm. %1$sMësoni më tepër%2$s",
+        "SwaggerPageTokenConnected": "Token-i u lidh",
+        "SwaggerPageTokenConnectedHeading": "Token-i API Matomo u lidh",
+        "UseTryItOutForLiveResponse": "Shembujt e përgjigjeve lypin leje Superpërdoruesi. Përdorni “Try it out”, që të shihni një përgjigje të drejtpërdrejtë.",
+        "UserAuthentication": "Mirëfilltësim përdoruesi",
+        "UserAuthenticationManageTokens": "Token-ët tuaj të mirëfilltësimit mund t’i administroni te faqja juaj e sigurisë.",
+        "UserAuthenticationUsingTokenAuth": "Nëse doni të kërkoni të dhëna brenda një programthi, një crontab-i, etj., lypset të shtoni te thirrjet drejt API-t parametrin URL '%3$s', për URL që lypin mirëfilltësim."
     }
 }
