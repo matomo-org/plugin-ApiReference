@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Notenda auðkenning"
+        "LookingForLegacyApiReference": "Ertu að leita að eldri API tilvísuninni? Síðan %1$seldri API tilvísun%2$s er enn tiltæk á meðan við höldum áfram að bæta nýju API skjölunina. Ef eitthvað vantar eða hegðar sér óvænt í þessari nýju útgáfu skaltu %3$slátta okkur vita%4$s svo við getum bætt upplifunina.",
+        "ReportingApiMoreInformation": "Frekari upplýsingar um Matomo API eru í %1$sKynningu á Matomo API%2$s og %3$sMatomo API tilvísuninni%4$s.",
+        "ReportingApiReference": "Tilvísun fyrir skýrslu-API",
+        "ReportingApiSummary": "Öll gögn í Matomo eru aðgengileg í gegnum einföld API.",
+        "SwaggerPageConnectToken": "Auðkenna með Matomo API tákni",
+        "SwaggerPagePluginEmpty": "Engar íbætur eru stilltar á leyfislista ApiReference.",
+        "SwaggerPageRemoveToken": "Fjarlægja tákn",
+        "SwaggerPageRequestFailed": "Ekki tókst að hlaða leyfislista íbóta.",
+        "SwaggerPageSearchNoResults": "Engar íbætur passa við leitina.",
+        "SwaggerPageSearchPlaceholder": "Leita eftir heiti íbótar",
+        "SwaggerPageSpecLoadFailed": "Ekki tókst að hlaða OpenAPI lýsingunni fyrir þessa íbót.",
+        "SwaggerPageSpecNotAvailable": "OpenAPI lýsingin er ekki enn tiltæk fyrir þessa íbót. %1$sFrekari upplýsingar%2$s",
+        "SwaggerPageTokenConnected": "Tákn tengt",
+        "SwaggerPageTokenConnectedHeading": "Matomo API tákn tengt",
+        "UseTryItOutForLiveResponse": "Dæmi um svör krefjast aðgangs ofurnotanda. Notaðu Try it out til að sjá svar í rauntíma.",
+        "UserAuthentication": "Notenda auðkenning",
+        "UserAuthenticationManageTokens": "Þú getur stjórnað auðkenningartáknunum þínum á öryggissíðunni.",
+        "UserAuthenticationUsingTokenAuth": "Ef þú vilt sækja gögn í skriftu, crontab o.s.frv. þarftu að bæta '%3$s' URL færibreytunni við API köllin fyrir vefslóðir sem krefjast auðkenningar."
     }
 }

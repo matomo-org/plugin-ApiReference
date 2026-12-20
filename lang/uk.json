@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Шукаєте попередній довідник API? Сторінка %1$sпопереднього довідника API%2$s залишається доступною, поки ми вдосконалюємо нову документацію API. Якщо в новій версії чогось бракує або щось працює неочікувано, %3$sповідомте нам%4$s, щоб ми могли покращити її.",
         "ReportingApiMoreInformation": "Докладніше про API Matomo доступно у %1$sВступі до Matomo API%2$s та %3$sДовідковому описі Matomo API%4$s.",
         "ReportingApiReference": "Повідомлення довідкової інформації по API",
-        "UserAuthentication": "Аутентифікація користоувача"
+        "ReportingApiSummary": "Усі дані Matomo доступні через прості API.",
+        "SwaggerPageConnectToken": "Автентифікуватися за допомогою токена API Matomo",
+        "SwaggerPagePluginEmpty": "У списку дозволених плагінів ApiReference нічого не налаштовано.",
+        "SwaggerPageRemoveToken": "Видалити токен",
+        "SwaggerPageRequestFailed": "Не вдалося завантажити список дозволених плагінів.",
+        "SwaggerPageSearchNoResults": "Немає плагінів, які відповідають вашому пошуку.",
+        "SwaggerPageSearchPlaceholder": "Пошук за назвою плагіна",
+        "SwaggerPageSpecLoadFailed": "Не вдалося завантажити специфікацію OpenAPI для цього плагіна.",
+        "SwaggerPageSpecNotAvailable": "Специфікація OpenAPI для цього плагіна ще недоступна. %1$sДокладніше%2$s",
+        "SwaggerPageTokenConnected": "Токен під’єднано",
+        "SwaggerPageTokenConnectedHeading": "Токен API Matomo під’єднано",
+        "UseTryItOutForLiveResponse": "Для прикладів відповідей потрібен доступ суперкористувача. Скористайтеся Try it out, щоб отримати відповідь у реальному часі.",
+        "UserAuthentication": "Аутентифікація користоувача",
+        "UserAuthenticationManageTokens": "Керувати токенами автентифікації можна на сторінці безпеки.",
+        "UserAuthenticationUsingTokenAuth": "Щоб запитувати дані зі скрипту, crontab тощо, потрібно додати параметр URL «%3$s» до викликів API для URL-адрес, які вимагають автентифікації."
     }
 }

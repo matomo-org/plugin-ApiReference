@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Overenie užívateľa"
+        "LookingForLegacyApiReference": "Hľadáte pôvodnú referenčnú dokumentáciu API? Stránka %1$spôvodnej referenčnej dokumentácie API%2$s je stále dostupná, kým zlepšujeme novú dokumentáciu API. Ak v tejto novej verzii niečo chýba alebo nefunguje podľa očakávania, %3$sdajte nám vedieť%4$s, aby sme ju mohli zlepšiť.",
+        "ReportingApiMoreInformation": "Ďalšie informácie o rozhraniach API Matomo nájdete v dokumentoch %1$sÚvod do API Matomo%2$s a %3$sReferenčná dokumentácia API Matomo%4$s.",
+        "ReportingApiReference": "Referenčná dokumentácia reportovacieho API",
+        "ReportingApiSummary": "Všetky údaje v Matomo sú dostupné prostredníctvom jednoduchých rozhraní API.",
+        "SwaggerPageConnectToken": "Overiť pomocou tokenu API Matomo",
+        "SwaggerPagePluginEmpty": "V zozname povolených pluginov ApiReference nie sú nakonfigurované žiadne pluginy.",
+        "SwaggerPageRemoveToken": "Odstrániť token",
+        "SwaggerPageRequestFailed": "Nepodarilo sa načítať zoznam povolených pluginov.",
+        "SwaggerPageSearchNoResults": "Vyhľadávaniu nezodpovedajú žiadne pluginy.",
+        "SwaggerPageSearchPlaceholder": "Hľadať podľa názvu pluginu",
+        "SwaggerPageSpecLoadFailed": "Nepodarilo sa načítať špecifikáciu OpenAPI pre tento plugin.",
+        "SwaggerPageSpecNotAvailable": "Špecifikácia OpenAPI pre tento plugin zatiaľ nie je dostupná. %1$sViac informácií%2$s",
+        "SwaggerPageTokenConnected": "Token bol pripojený",
+        "SwaggerPageTokenConnectedHeading": "Token API Matomo bol pripojený",
+        "UseTryItOutForLiveResponse": "Príklady odpovedí vyžadujú prístup supersprávcu. Aktuálnu odpoveď zobrazíte pomocou možnosti Try it out.",
+        "UserAuthentication": "Overenie užívateľa",
+        "UserAuthenticationManageTokens": "Svoje autentifikačné tokeny môžete spravovať na stránke bezpečnosti.",
+        "UserAuthenticationUsingTokenAuth": "Ak chcete získavať údaje v skripte, úlohe crontab a podobne, do volaní API pre URL adresy vyžadujúce overenie musíte pridať parameter URL '%3$s'."
     }
 }
