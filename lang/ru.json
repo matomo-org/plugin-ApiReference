@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Ищете старый справочник API? %1$sПрежняя версия справочника API%2$s остаётся доступной, пока мы улучшаем новую документацию API. Если в новой версии чего-то не хватает или что-то работает неожиданно, %3$sсообщите нам%4$s, чтобы мы могли её улучшить.",
         "ReportingApiMoreInformation": "Больше информации о Matomo API доступно в разделах %1$sIntroduction to Matomo API%2$s и %3$sMatomo API Reference%4$s.",
         "ReportingApiReference": "Справочник по API отчетов",
-        "UserAuthentication": "Аутентификация пользователя"
+        "ReportingApiSummary": "Все данные Matomo доступны через простые API.",
+        "SwaggerPageConnectToken": "Пройти аутентификацию с токеном API Matomo",
+        "SwaggerPagePluginEmpty": "В списке разрешённых ApiReference не настроен ни один плагин.",
+        "SwaggerPageRemoveToken": "Удалить токен",
+        "SwaggerPageRequestFailed": "Не удалось загрузить список разрешённых плагинов.",
+        "SwaggerPageSearchNoResults": "Нет плагинов, соответствующих поиску.",
+        "SwaggerPageSearchPlaceholder": "Поиск по названию плагина",
+        "SwaggerPageSpecLoadFailed": "Не удалось загрузить спецификацию OpenAPI этого плагина.",
+        "SwaggerPageSpecNotAvailable": "Спецификация OpenAPI для этого плагина пока недоступна. %1$sПодробнее%2$s",
+        "SwaggerPageTokenConnected": "Токен подключён",
+        "SwaggerPageTokenConnectedHeading": "Токен API Matomo подключён",
+        "UseTryItOutForLiveResponse": "Для примеров ответов нужны права суперпользователя. Используйте Try it out, чтобы увидеть реальный ответ.",
+        "UserAuthentication": "Аутентификация пользователя",
+        "UserAuthenticationManageTokens": "Управлять токенами аутентификации можно на странице безопасности.",
+        "UserAuthenticationUsingTokenAuth": "Для запроса данных из скрипта, задания crontab и т. п. добавьте параметр URL '%3$s' в вызовы API для URL, требующих аутентификации."
     }
 }
