@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "Overitev uporabnika"
+        "LookingForLegacyApiReference": "Iščete prejšnjo referenčno dokumentacijo API-ja? Stran s %1$sprejšnjo referenčno dokumentacijo API-ja%2$s je še vedno na voljo, medtem ko izboljšujemo novo dokumentacijo API-ja. Če v tej novi različici kaj manjka ali ne deluje po pričakovanjih, %3$snam sporočite%4$s, da bomo lahko izboljšali uporabniško izkušnjo.",
+        "ReportingApiMoreInformation": "Več informacij o API-jih Matomo najdete v %1$suvodu v API Matomo%2$s in %3$sreferenčni dokumentaciji API-ja Matomo%4$s.",
+        "ReportingApiReference": "Referenčna dokumentacija API-ja za poročanje",
+        "ReportingApiSummary": "Vsi podatki v sistemu Matomo so na voljo prek preprostih API-jev.",
+        "SwaggerPageConnectToken": "Preverite pristnost z žetonom API-ja Matomo",
+        "SwaggerPagePluginEmpty": "Na seznamu dovoljenih vtičnikov ApiReference ni nastavljen noben vtičnik.",
+        "SwaggerPageRemoveToken": "Odstrani žeton",
+        "SwaggerPageRequestFailed": "Seznama dovoljenih vtičnikov ni bilo mogoče naložiti.",
+        "SwaggerPageSearchNoResults": "Noben vtičnik ne ustreza vašemu iskanju.",
+        "SwaggerPageSearchPlaceholder": "Išči po imenu vtičnika",
+        "SwaggerPageSpecLoadFailed": "Specifikacije OpenAPI za ta vtičnik ni bilo mogoče naložiti.",
+        "SwaggerPageSpecNotAvailable": "Specifikacija OpenAPI za ta vtičnik še ni na voljo. %1$sVeč informacij%2$s",
+        "SwaggerPageTokenConnected": "Žeton je povezan",
+        "SwaggerPageTokenConnectedHeading": "Žeton API-ja Matomo je povezan",
+        "UseTryItOutForLiveResponse": "Za primere odgovorov potrebujete dostop superuporabnika. Za ogled dejanskega odgovora uporabite možnost Try it out.",
+        "UserAuthentication": "Overitev uporabnika",
+        "UserAuthenticationManageTokens": "Žetone za preverjanje pristnosti lahko upravljate na strani z varnostnimi nastavitvami.",
+        "UserAuthenticationUsingTokenAuth": "Če želite zahtevati podatke iz skripta, crontaba itd., morate klicem API-ja za URL-je, ki zahtevajo preverjanje pristnosti, dodati parameter URL-ja »%3$s«."
     }
 }
