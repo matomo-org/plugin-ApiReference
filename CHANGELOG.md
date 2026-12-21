@@ -1,6 +1,6 @@
 ## Changelog
 
-6.0.11
+6.0.11 - 2026-12-21
 - Updated translations
 
 6.0.10 - 2026-12-14
