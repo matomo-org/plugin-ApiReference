@@ -1,5 +1,22 @@
 {
     "ApiReference": {
-        "UserAuthentication": "تأیید هویت کاربر"
+        "LookingForLegacyApiReference": "به دنبال مرجع قدیمی API هستید؟ درحالی‌که مستندات جدید API را بهبود می‌دهیم، صفحهٔ %1$sمرجع قدیمی API%2$s همچنان در دسترس است. اگر در این نسخهٔ جدید چیزی کم است یا برخلاف انتظار عمل می‌کند، %3$sلطفاً به ما اطلاع دهید%4$s تا تجربهٔ استفاده را بهبود دهیم.",
+        "ReportingApiMoreInformation": "اطلاعات بیشتر دربارهٔ APIهای Matomo در %1$sآشنایی با API مربوط به Matomo%2$s و %3$sمرجع API مربوط به Matomo%4$s در دسترس است.",
+        "ReportingApiReference": "مرجع API گزارش‌دهی",
+        "ReportingApiSummary": "همهٔ داده‌های Matomo از طریق APIهای ساده در دسترس هستند.",
+        "SwaggerPageConnectToken": "احراز هویت با توکن API مربوط به Matomo",
+        "SwaggerPagePluginEmpty": "هیچ افزونه‌ای در فهرست مجاز ApiReference پیکربندی نشده است.",
+        "SwaggerPageRemoveToken": "حذف توکن",
+        "SwaggerPageRequestFailed": "بارگیری فهرست مجاز افزونه‌ها ممکن نشد.",
+        "SwaggerPageSearchNoResults": "هیچ افزونه‌ای با جست‌وجوی شما مطابقت ندارد.",
+        "SwaggerPageSearchPlaceholder": "جست‌وجو بر اساس نام افزونه",
+        "SwaggerPageSpecLoadFailed": "بارگیری مشخصات OpenAPI برای این افزونه ممکن نشد.",
+        "SwaggerPageSpecNotAvailable": "مشخصات OpenAPI هنوز برای این افزونه در دسترس نیست. %1$sبیشتر بدانید%2$s",
+        "SwaggerPageTokenConnected": "توکن متصل شد",
+        "SwaggerPageTokenConnectedHeading": "توکن API مربوط به Matomo متصل شد",
+        "UseTryItOutForLiveResponse": "پاسخ‌های نمونه به دسترسی مدیر ارشد نیاز دارند. برای دیدن پاسخ زنده از Try it out استفاده کنید.",
+        "UserAuthentication": "تأیید هویت کاربر",
+        "UserAuthenticationManageTokens": "می‌توانید توکن‌های احراز هویت خود را در صفحهٔ امنیت خود مدیریت کنید.",
+        "UserAuthenticationUsingTokenAuth": "اگر می‌خواهید در اسکریپت، crontab و موارد مشابه داده درخواست کنید، باید پارامتر نشانی '%3$s' را به فراخوانی‌های API برای نشانی‌های نیازمند احراز هویت اضافه کنید."
     }
 }
