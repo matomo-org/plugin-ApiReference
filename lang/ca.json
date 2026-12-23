@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Busqueu la referència antiga de l'API? La pàgina de la %1$sreferència antiga de l'API%2$s continua disponible mentre millorem la nova documentació de l'API. Si falta alguna cosa o si aquesta nova versió no es comporta com caldria, %3$sfeu-nos-ho saber%4$s perquè puguem millorar l'experiència.",
         "ReportingApiMoreInformation": "Més informació sobre les API de Matomo disponible a %1$sIntroducció a l'API de Matomo%2$s i a la %3$sReferència de l'API de Matomo%4$s.",
         "ReportingApiReference": "Referència de l'API d'informes",
-        "UserAuthentication": "Autentificació de l'usuari"
+        "ReportingApiSummary": "Totes les dades de Matomo estan disponibles mitjançant API senzilles.",
+        "SwaggerPageConnectToken": "Autenticació amb un testimoni de l'API de Matomo",
+        "SwaggerPagePluginEmpty": "No hi ha cap connector configurat a la llista d'autoritzats d'ApiReference.",
+        "SwaggerPageRemoveToken": "Elimina el testimoni",
+        "SwaggerPageRequestFailed": "No s'ha pogut carregar la llista de connectors autoritzats.",
+        "SwaggerPageSearchNoResults": "Cap connector no coincideix amb la cerca.",
+        "SwaggerPageSearchPlaceholder": "Cerca per nom de connector",
+        "SwaggerPageSpecLoadFailed": "No s'ha pogut carregar l'especificació OpenAPI d'aquest connector.",
+        "SwaggerPageSpecNotAvailable": "L'especificació OpenAPI encara no està disponible per a aquest connector. %1$sMés informació%2$s",
+        "SwaggerPageTokenConnected": "Testimoni connectat",
+        "SwaggerPageTokenConnectedHeading": "Testimoni de l'API de Matomo connectat",
+        "UseTryItOutForLiveResponse": "Les respostes d'exemple requereixen accés de superusuari. Utilitzeu Try it out per veure una resposta en directe.",
+        "UserAuthentication": "Autentificació de l'usuari",
+        "UserAuthenticationManageTokens": "Podeu gestionar els vostres testimonis d'autenticació a la pàgina de seguretat.",
+        "UserAuthenticationUsingTokenAuth": "Si voleu sol·licitar dades des d'un script, un crontab, etc., heu d'afegir el paràmetre d'URL '%3$s' a les crides de l'API per als URL que requereixen autenticació."
     }
 }
