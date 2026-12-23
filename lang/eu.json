@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "APIaren erreferentzia zaharraren bila zabiltza? %1$sAPIaren erreferentzia zaharraren%2$s orria eskuragarri dago oraindik, APIaren dokumentazio berria hobetzen jarraitzen dugun bitartean. Bertsio berri honetan zerbait falta bada edo espero bezala ez badabil, %3$sjakinaraziguzu%4$s, esperientzia hobetu ahal izateko.",
         "ReportingApiMoreInformation": "Matomoren APIari buruzko informazio gehiagorako: %1$sMatomoren APIrako sarrera%2$s eta %3$sMatomoren APIaren erreferentzia%4$s.",
         "ReportingApiReference": "Txostenen API erreferentzia",
-        "UserAuthentication": "Erabiltzailearen autentifikazioa"
+        "ReportingApiSummary": "Matomoko datu guztiak API sinpleen bidez daude eskuragarri.",
+        "SwaggerPageConnectToken": "Autentifikatu Matomo API token batekin",
+        "SwaggerPagePluginEmpty": "Ez dago pluginik konfiguratuta ApiReference zerrenda zurian.",
+        "SwaggerPageRemoveToken": "Kendu tokena",
+        "SwaggerPageRequestFailed": "Ezin izan da pluginen zerrenda zuria kargatu.",
+        "SwaggerPageSearchNoResults": "Ez dago zure bilaketarekin bat datorren pluginik.",
+        "SwaggerPageSearchPlaceholder": "Bilatu pluginaren izenaren arabera",
+        "SwaggerPageSpecLoadFailed": "Ezin izan da plugin honen OpenAPI zehaztapena kargatu.",
+        "SwaggerPageSpecNotAvailable": "OpenAPI zehaztapena ez dago oraindik eskuragarri plugin honetarako. %1$sIkasi gehiago%2$s",
+        "SwaggerPageTokenConnected": "Tokena konektatuta",
+        "SwaggerPageTokenConnectedHeading": "Matomo API tokena konektatuta",
+        "UseTryItOutForLiveResponse": "Adibidezko erantzunek super erabiltzaile sarbidea behar dute. Erabili Try it out zuzeneko erantzun bat ikusteko.",
+        "UserAuthentication": "Erabiltzailearen autentifikazioa",
+        "UserAuthenticationManageTokens": "Zure autentifikazio-tokenak segurtasun-orrian kudea ditzakezu.",
+        "UserAuthenticationUsingTokenAuth": "Datuak script batean, crontab batean eta abar eskatu nahi badituzu, '%3$s' URL parametroa gehitu behar diezu API deiei, autentifikazioa behar duten URLetarako."
     }
 }
