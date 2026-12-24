@@ -377,7 +377,14 @@ class Inline
                         // a !php/const or !php/enum key of an embedded mapping is evaluated by parseMapping()
                         $evaluate = null === $tag && !Parser::preg_match('/!php\\/(?:const|enum) [^ ,\\]]+?(?<!:): +[^ ,\\]]/A', substr($sequence, $i, strcspn($sequence, ',]', $i)));
                         $offset = $i;
-                        $value = self::parseScalar($sequence, $flags, [',', ']'], $i, $evaluate, $references, $isQuoted, $state);
+                        $quoted = '"' === $sequence[$i] || "'" === $sequence[$i];
+                        $value = self::parseScalar($sequence, $flags, $quoted ? [',', ']', ':'] : [',', ']'], $i, $evaluate, $references, $isQuoted, $state);
+                        if ($quoted && ':' === $sequence[$i + strspn($sequence, ' ', $i)]) {
+                            // embedded mapping with a quoted key
+                            $i = self::findEmbeddedMappingEnd($sequence, $offset);
+                            $pos = 0;
+                            $value = self::parseMapping($state, '{' . substr($sequence, $offset, $i - $offset) . '}', $flags, $pos, $references);
+                        }
                         // the value can be an array if a reference has been resolved to an array var
                         if (\is_string($value) && !$isQuoted && str_contains($value, ': ')) {
                             // embedded mapping, whose value can be a collection that spans several scalars
@@ -563,8 +570,9 @@ class Inline
                 if ($isMergeKey) {
                     $allowOverwrite = \true;
                 }
+                ++$i;
                 while ($i < $len) {
-                    if (':' === $mapping[$i] || ' ' === $mapping[$i] || "\n" === $mapping[$i]) {
+                    if (' ' === $mapping[$i] || "\n" === $mapping[$i]) {
                         ++$i;
                         continue;
                     }
@@ -727,7 +735,11 @@ class Inline
                         $s = substr($scalar, 6);
                         if (\in_array($s[0] ?? '', ['"', "'"], \true)) {
                             $isQuotedString = \true;
-                            $s = self::parseQuotedScalar($s);
+                            $i = 6;
+                            $s = self::parseQuotedScalar($scalar, $i);
+                            if (isset($scalar[$i])) {
+                                throw new ParseException(\sprintf('Unexpected characters near "%s".', substr($scalar, $i)), self::$parsedLineNumber + 1, $scalar, self::$parsedFilename);
+                            }
                         }
                         return $s;
                     case str_starts_with($scalar, '! '):
@@ -899,7 +911,12 @@ class Inline
     {
         $parsedBinaryData = preg_replace('/\\s/', '', $scalar);
         if (\in_array($parsedBinaryData[0] ?? '', ['"', "'"], \true)) {
-            $parsedBinaryData = self::parseQuotedScalar($parsedBinaryData);
+            $quotedBinaryData = $parsedBinaryData;
+            $i = 0;
+            $parsedBinaryData = self::parseQuotedScalar($quotedBinaryData, $i);
+            if (isset($quotedBinaryData[$i])) {
+                throw new ParseException(\sprintf('Unexpected characters near "%s".', substr($quotedBinaryData, $i)), self::$parsedLineNumber + 1, $scalar, self::$parsedFilename);
+            }
         }
         if ('' === $parsedBinaryData) {
             return '';
