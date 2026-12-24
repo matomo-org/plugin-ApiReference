@@ -1,7 +1,22 @@
 {
     "ApiReference": {
+        "LookingForLegacyApiReference": "Busca a referencia antiga da API? A páxina da %1$sreferencia antiga da API%2$s segue dispoñible mentres continuamos mellorando a nova documentación da API. Se falta algo ou algo non funciona como se espera nesta nova versión, %3$sinfórmenos%4$s para que poidamos mellorar a experiencia.",
         "ReportingApiMoreInformation": "Máis información sobre as API de Matomo dispoñibles en %1$sIntrodución á API de Matomo%2$s e a %3$sReferencia da API de Matomo%4$s.",
         "ReportingApiReference": "Referencia da API de informes",
-        "UserAuthentication": "Autenticación do usuario"
+        "ReportingApiSummary": "Todos os datos de Matomo están dispoñibles a través de API sinxelas.",
+        "SwaggerPageConnectToken": "Autenticarse cun token da API de Matomo",
+        "SwaggerPagePluginEmpty": "Non hai ningún complemento configurado na lista de complementos permitidos de ApiReference.",
+        "SwaggerPageRemoveToken": "Quitar o token",
+        "SwaggerPageRequestFailed": "Non se puido cargar a lista de complementos permitidos.",
+        "SwaggerPageSearchNoResults": "Ningún complemento coincide coa súa busca.",
+        "SwaggerPageSearchPlaceholder": "Buscar polo nome do complemento",
+        "SwaggerPageSpecLoadFailed": "Non se puido cargar a especificación OpenAPI deste complemento.",
+        "SwaggerPageSpecNotAvailable": "A especificación OpenAPI aínda non está dispoñible para este complemento. %1$sMáis información%2$s",
+        "SwaggerPageTokenConnected": "Token conectado",
+        "SwaggerPageTokenConnectedHeading": "Token da API de Matomo conectado",
+        "UseTryItOutForLiveResponse": "As respostas de exemplo requiren acceso de superusuario. Use Try it out para ver unha resposta en directo.",
+        "UserAuthentication": "Autenticación do usuario",
+        "UserAuthenticationManageTokens": "Pode xestionar os seus tokens de autenticación na súa páxina de seguridade.",
+        "UserAuthenticationUsingTokenAuth": "Se quere solicitar datos nun script, nun crontab etc., ten que engadir o parámetro de URL '%3$s' ás chamadas da API para os URL que requiren autenticación."
     }
 }
